@@ -24,4 +24,8 @@ S aplikací Pick+ si procvičíte orientaci na kytarovém hmatníku, čtení a z
 
 ## Aktualizace
 
-Odkazy ke stažení vždy vedou na nejnovější stabilní verzi. Ke stažení nepotřebujete účet na GitHubu. Pokud chcete dostávat upozornění na nové verze, přihlaste se na GitHub a zvolte **Watch → Custom → Releases**.
+**Máte verzi 0.4.12 nebo starší?** Stáhněte si novou verzi ručně pomocí odkazů nahoře. Ke stažení nepotřebujete účet na GitHubu. Soubor uložte do složky, do které můžete zapisovat.
+
+Od verze 0.4.13 Pick+ při spuštění kontroluje, zda je na GitHubu nová verze. Kontrolu můžete spustit i kliknutím na číslo verze vpravo dole. Aktualizaci můžete nainstalovat hned, odložit ji nebo danou verzi přeskočit.
+
+Stahování začne až po vašem potvrzení. Pick+ ověří digitální podpis a kontrolní součet souboru, nainstaluje aktualizaci a znovu se spustí. Nastavení i postup ve cvičeních zůstanou zachovány.

@@ -1,27 +1,27 @@
 # Pick+
 
-Тренажёр для гитаристов и тех, кто изучает нотную грамоту. Работает без интернета. Интерфейс и озвучка на русском, украинском, чешском и английском языках.
+S aplikací Pick+ si procvičíte orientaci na kytarovém hmatníku, čtení a zápis not i hudební teorii. Funguje i bez internetu. Rozhraní a hlasové pokyny jsou k dispozici v češtině, ukrajinštině, ruštině a angličtině.
 
-## Скачать последнюю версию
+## Stáhnout nejnovější verzi
 
-| Система | Загрузка | Как запустить |
+| Systém | Ke stažení | Jak aplikaci spustit |
 |---|---|---|
-| Windows x64 | [Скачать EXE](https://github.com/Gleb4k/Pick-Plus-Releases/releases/latest/download/Pick-Plus-windows-x64.exe) | Откройте скачанный файл. |
-| Linux x86_64 | [Скачать AppImage](https://github.com/Gleb4k/Pick-Plus-Releases/releases/latest/download/Pick-Plus-linux-x86_64.AppImage) | В свойствах файла разрешите запуск как программы и откройте его. |
+| Windows x64 | [Stáhnout EXE](https://github.com/Gleb4k/Pick-Plus-Releases/releases/latest/download/Pick-Plus-windows-x64.exe) | Spusťte stažený soubor. |
+| Linux x86_64 | [Stáhnout AppImage](https://github.com/Gleb4k/Pick-Plus-Releases/releases/latest/download/Pick-Plus-linux-x86_64.AppImage) | Ve vlastnostech souboru povolte spuštění a soubor otevřete. |
 
-[Что нового](https://github.com/Gleb4k/Pick-Plus-Releases/releases/latest) · [Все версии](https://github.com/Gleb4k/Pick-Plus-Releases/releases) · [Контрольные суммы SHA-256](https://github.com/Gleb4k/Pick-Plus-Releases/releases/latest/download/SHA256SUMS.txt)
+[Co je nového](https://github.com/Gleb4k/Pick-Plus-Releases/releases/latest) · [Všechny verze](https://github.com/Gleb4k/Pick-Plus-Releases/releases) · [Kontrolní součty SHA-256](https://github.com/Gleb4k/Pick-Plus-Releases/releases/latest/download/SHA256SUMS.txt)
 
-## Что можно тренировать
+## Co si můžete procvičit
 
-- **Гитара.** Находите ноты на грифе и отрабатывайте интервалы.
-- **Нотная запись.** Ставьте ноты мышью в скрипичном, басовом, альтовом и теноровом ключах. Пройдите весь диапазон без ошибок, чтобы открыть диезы и бемоли.
-- **Теория.** Изучайте темп, динамику, штрихи и украшения. Проверяйте себя по карточкам и пишите музыкальные диктанты.
-- **Ритм.** Настройте размер, акценты и деление долей во встроенном метрономе или задайте темп нажатиями TAP.
+- **Kytara.** Najděte a zahrajte vylosovaný tón na zvýrazněné struně nebo si procvičte intervaly.
+- **Notový zápis.** Kliknutím do notové osnovy zapisujte noty v houslovém, basovém, altovém a tenorovém klíči. Jakmile v daném klíči zvládnete celý rozsah bez chyby, odemknete cvičení s křížky a béčky.
+- **Hudební teorie.** Naučte se označení tempa, dynamiky, artikulace a melodických ozdob. Znalosti si ověřte pomocí kartiček nebo si vyzkoušejte hudební diktát.
+- **Rytmus.** Ve vestavěném metronomu si nastavte takt, přízvuky a dělení dob. Tempo můžete také vyťukat tlačítkem TAP.
 
-| Выбор упражнения | Скрипичный ключ |
+| Kytarové tóny | Houslový klíč |
 |---|---|
-| ![Каталог упражнений](theory.png) | ![Звукоряд и обозначения октав](clef.png) |
+| ![Úkol zahrát tón F na struně D](theory.png) | ![Noty v houslovém klíči a označení oktáv](clef.png) |
 
-## Обновления
+## Aktualizace
 
-Ссылки выше всегда ведут на последнюю стабильную версию. Чтобы получать уведомления от GitHub, выберите **Watch → Custom → Releases**. Для скачивания аккаунт не нужен.
+Odkazy ke stažení vždy vedou na nejnovější stabilní verzi. Ke stažení nepotřebujete účet na GitHubu. Pokud chcete dostávat upozornění na nové verze, přihlaste se na GitHub a zvolte **Watch → Custom → Releases**.
